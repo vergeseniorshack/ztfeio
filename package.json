@@ -1,0 +1,68 @@
+{
+  "name": "better-quant-wiki",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "量化精要 Better Quant Wiki：中英对照的量化金融核心知识，含术语表、公式与 Quant Wiki 勘误。A bilingual quantitative finance primer and glossary.",
+  "keywords": [
+    "quantitative-finance",
+    "quant",
+    "quant-wiki",
+    "glossary",
+    "wiki",
+    "bilingual",
+    "chinese",
+    "derivatives",
+    "risk-management",
+    "factor-investing",
+    "black-scholes",
+    "options",
+    "probability",
+    "nextjs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tomortec/better-quant-wiki.git"
+  },
+  "homepage": "https://wiki.zibenxiuxing.com",
+  "bugs": {
+    "url": "https://github.com/Tomortec/better-quant-wiki/issues"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "next typegen && tsc --noEmit",
+    "glossary": "node scripts/generate-glossary.mjs"
+  },
+  "dependencies": {
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "cmdk": "^1.1.1",
+    "katex": "^0.18.4",
+    "lucide-react": "^1.37.0",
+    "next": "16.3.3",
+    "next-themes": "^0.4.6",
+    "radix-ui": "^1.6.7",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "shadcn": "^4.19.0",
+    "tailwind-merge": "^3.6.0",
+    "tw-animate-css": "^1.4.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/katex": "^0.16.8",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.3.3",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
